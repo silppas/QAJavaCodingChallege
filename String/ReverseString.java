@@ -11,7 +11,10 @@ public class ReverseString
         }
 
         System.out.println("The reversed string is "+ reverse);
-
+        /*
+        StringBuilder string = new StringBuilder("String");
+        string.reverse()
+        */
 
     }
 
